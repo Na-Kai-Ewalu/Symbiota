@@ -63,6 +63,11 @@ $collectionSearchPage = !empty($SHOULD_USE_HARVESTPARAMS) ? '/collections/index.
 						</a>
 					</li>
 					<li>
+						<a href="<?= $CLIENT_ROOT ?>/active-members">
+							<?= "Active Members" ?>
+						</a>
+					</li>
+					<li>
 						<a href="<?= $CLIENT_ROOT ?>/project-overviews">
 							<?= "Project Overviews" ?>
 						</a>
@@ -80,11 +85,6 @@ $collectionSearchPage = !empty($SHOULD_USE_HARVESTPARAMS) ? '/collections/index.
 					<li>
 						<a href="<?= $CLIENT_ROOT ?>/contacts">
 							<?= "Media & Contact" ?>
-						</a>
-					</li>
-					<li>
-						<a href="<?= $CLIENT_ROOT ?>/collaborators-hub">
-							<?= "Collaborators Hub" ?>
 						</a>
 					</li>
 					<!--

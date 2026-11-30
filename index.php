@@ -45,14 +45,17 @@ header('Content-Type: text/html; charset=' . $CHARSET);
 			<div>
 				<h1>Welcome</h1>
 				<p>
-					Our collective, named Nā Kai ʻEwalu ("The Eight Currents"), brings together lawaiʻa and scientists under the guidance 
-					of elder fisher and marine steward Uncle Mac Poepoe. We partner skilled indigenous subsistence fishers with conventional 
-					scientists to use traditional knowledge and conventional scientific methods for studying pressing environmental and resource 
-					management questions across the island chain.
+					Our collective, named <i>Nā Kai ʻEwalu</i> ("The Eight Currents", NK8) is an Indigenous-led collective of lawaiʻa (fishers), 
+					kūpuna (elders), mākua (parents), ʻōpio (youth), and research partners working together to strengthen marine stewardship across Hawaiʻi. 
+					Convened by Kuaʻāina Ulu ʻAuamo (KUA) under the guidance of Uncle Mac Poepoe, NK8 is founded on the understanding that ocean health depends 
+					on the continued practice and transmission of Indigenous relationships, responsibilities, and ways of knowing. We model an indigenous-led 
+					monitoring-to-management pipeline, sensitive to rapid and place-based change, to study pressing environmental and resource management 
+					questions across the island chain of Hawaiʻi. Our two active projects focus on monitoring ʻamaʻama and moi.
 				</p>
 				<p>
-					This data portal has been established to steward data relating to Nā Kai 'Ewalu monitoring, stewardship projects and scientific publications. 
-					Our project data are accessible through the "Data Sharing" page, linked in the menu above.
+					This data portal has been established to steward data relating to Nā Kai 'Ewalu monitoring projects and scientific publications. 
+					Our project data are indexed on our "Data Sharing" page and community members and researchers can request data access through the 
+					“Data access requests” tab in the menu above.
 				</p>
 			</div>
 		<!--

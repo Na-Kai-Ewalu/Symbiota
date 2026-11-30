@@ -1,4 +1,5 @@
 <footer>
+	<p><a href="https://kuahawaii.org/" target="_blank">https://kuahawaii.org/</a></p>
 	<div class="logo-gallery">
 		<?php
 		//include($SERVER_ROOT . '/accessibility/module.php');
@@ -17,14 +18,11 @@
 			<img src="<?= $CLIENT_ROOT; ?>/images/layout/berkeley.png"  alt="<?= "UC Berkeley Logo" ?>" />
 		</a>
 		-->
-		<a href="https://biodiversity.ku.edu" target="_blank" title="<?= $LANG['F_KU-BI'] ?>" aria-label="<?= $LANG['F_KU-BI'] ?>">
-			<img src="<?= $CLIENT_ROOT; ?>/images/layout/ku-bi_logo.png"  alt="<?= $LANG['F_KU-BI_LOGO'] ?>" />
-		</a>
 		<a href="https://symbiota.org/" target="_blank" title="<?= $LANG['F_SSH'] ?>" aria-label="<?= $LANG['F_SSH'] ?>">
 			<img src="<?= $CLIENT_ROOT; ?>/images/layout/SSH.png"  alt="<?= $LANG['F_SSH_LOGO'] ?>" />
 		</a>
+		<a href="https://www.pohakupelemaka.org/" target="_blank" title="<?= 'Pōhaku Pelemaka' ?>" aria-label="<?= 'Pōhaku Pelemaka' ?>">
+			<img src="<?= $CLIENT_ROOT; ?>/images/layout/PP_logo.jpeg"  alt="<?= 'Pōhaku Pelemaka logo' ?>" />
+		</a>
 	</div>
-	<p>
-		<?= $LANG['F_POWERED_BY'] ?> <a href="https://symbiota.org/" target="_blank">Symbiota</a>.
-	</p>
 </footer>

@@ -27,7 +27,10 @@ header("Content-Type: text/html; charset=".$CHARSET);
 		<div role="main" id="innertext">
 			<h1 class="page-heading"><?= "Data Access Requests" ?></h1>
 
-			<p></p>
+			<p>Researchers and community members can request data access through this form. Our data governance board meets ad-hoc to review new requests. 
+				If you have a time-sensitive request, please also email XXX <i>after</i> your data request form has been submitted. 
+				Please take care to complete your data request fully and accurately. Incomplete requests will be automatically denied.
+			</p>
 
 		</div>
 		<?php

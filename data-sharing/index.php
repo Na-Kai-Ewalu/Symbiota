@@ -26,10 +26,12 @@ header("Content-Type: text/html; charset=".$CHARSET);
 		<!-- This is inner text! -->
 		<div role="main" id="innertext">
 			<h1 class="page-heading"><?= "Data Sharing" ?></h1>
-
+				<h2>Moi genome</h2>
+				<p>In 2022 we sequenced the moi genome to support a project using DNA methylation as an additional method for ageing moi. We partnered with genomics aotearoa to house this genome.</p>
+				<h2>Poepoe et al 2025</h2>
+				<p>In 2025, NK8 published the article “<a href="https://royalsocietypublishing.org/rspb/article/292/2061/20252028/366109/Co-creating-intergenerational-knowledge-about" target="_blank">Co-creating intergenerational knowledge about Hawaiian moi (Polydactylus sexfilis) reproductive cycles in a changing climate</a>” in Proceedings of the Royal Society B, which details their collaborative approach to generating knowledge and the value of this process for effective and long-term stewardship of moi fish.</p>
 			<p>
-				Electronic Supplementary Materials for our research article titled "Co-creating intergenerational knowledge about Hawaiian moi 
-				(<i>Polydactylus sexfilis</i>) reproductive cycles in a changing climate" (doi: 10.1098/rspb.2025.2028) are available below:
+				Electronic Supplementary Materials are available below:
 			</p>
 			<div id="innertext">
 				<li>
