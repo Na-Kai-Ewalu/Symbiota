@@ -7,10 +7,13 @@
 		<a href="https://kuahawaii.org/" target="_blank" title="<?= "KUA" ?>" aria-label="<?= "KUA" ?>">
 			<img src="<?= $CLIENT_ROOT; ?>/images/layout/kua-logo.png"  alt="<?= "KUA Logo" ?>" />
 		</a>
-		<!--
-		<a href="https://www.hawaii.edu/" target="_blank" title="<?= "University of Hawaii" ?>" aria-label="<?= "University of Hawaii" ?>">
-			<img src="<?= $CLIENT_ROOT; ?>/images/layout/uni-hawaii.png"  alt="<?= "University of Hawaii Seal" ?>" />
+		<a href="" target="_blank" title="<?= "Kuhialoko" ?>" aria-label="<?= "Kuhialoko" ?>">
+			<img src="<?= $CLIENT_ROOT; ?>/images/layout/kuhialoko.png"  alt="<?= "Kuhialoko" ?>" />
 		</a>
+		<a href="https://www.pohakupelemaka.org/" target="_blank" title="<?= 'Pōhaku Pelemaka' ?>" aria-label="<?= 'Pōhaku Pelemaka' ?>">
+			<img src="<?= $CLIENT_ROOT; ?>/images/layout/PP_logo.jpeg"  alt="<?= 'Pōhaku Pelemaka logo' ?>" />
+		</a>
+		<!--
 		<a href="https://www.stanford.edu/" target="_blank" title="<?= "Stanford University" ?>" aria-label="<?= "Stanford University" ?>">
 			<img src="<?= $CLIENT_ROOT; ?>/images/layout/stanford.png"  alt="<?= "Stanford University Logo" ?>" />
 		</a>
@@ -21,8 +24,6 @@
 		<a href="https://symbiota.org/" target="_blank" title="<?= $LANG['F_SSH'] ?>" aria-label="<?= $LANG['F_SSH'] ?>">
 			<img src="<?= $CLIENT_ROOT; ?>/images/layout/SSH.png"  alt="<?= $LANG['F_SSH_LOGO'] ?>" />
 		</a>
-		<a href="https://www.pohakupelemaka.org/" target="_blank" title="<?= 'Pōhaku Pelemaka' ?>" aria-label="<?= 'Pōhaku Pelemaka' ?>">
-			<img src="<?= $CLIENT_ROOT; ?>/images/layout/PP_logo.jpeg"  alt="<?= 'Pōhaku Pelemaka logo' ?>" />
-		</a>
+
 	</div>
 </footer>
