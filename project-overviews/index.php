@@ -49,7 +49,7 @@ header("Content-Type: text/html; charset=".$CHARSET);
 					adaptive management in the face of an uncertain climate and human coastal impact. Our Indigenous-led research uses traditional knowledge and conventional 
 					biology to steward biocultural resources, offering a model for fisheries management globally.
 				</p>
-				<img></img>
+				<div style="text-align: center;margin-bottom:2rem"><img src="../images/layout/moi_nk8_poster.JPG" style="width:700px" /></div>
 				<p><b>Poepoe et al. (in prep)</b> will track dynamic spawning patterns and age-at-maturity for moi by triangulating across Indigenous Knowledge, 
 				epigenetics, otolith ageing and hatchery records.</p>
 		</div>

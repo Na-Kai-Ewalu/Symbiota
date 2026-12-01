@@ -26,6 +26,7 @@ header("Content-Type: text/html; charset=".$CHARSET);
 		<!-- This is inner text! -->
 		<div role="main" id="innertext">
 			<h1 class="page-heading"><?= "Data Sharing" ?></h1>
+				<div style="text-align:left;"><img src="../images/layout/moi adult.PNG" style="width:250px" /></div>
 				<h2>Moi genome</h2>
 				<p>In 2022 we sequenced the moi genome to support a project using DNA methylation as an additional method for ageing moi. We partnered with genomics aotearoa to house this genome.</p>
 				<h2>Poepoe et al 2025</h2>

@@ -63,6 +63,8 @@ header('Content-Type: text/html; charset=' . $CHARSET);
 		}
 		?>
 		-->
+		<div style="text-align: center;margin-bottom:2rem"><img src="images/layout/NK8 Photo.png" style="width:700px" /></div>
+
 	</main>
 	<?php
 	include($SERVER_ROOT . '/includes/footer.php');
