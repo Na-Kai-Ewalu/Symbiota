@@ -63,7 +63,7 @@ header('Content-Type: text/html; charset=' . $CHARSET);
 		}
 		?>
 		-->
-		<div style="text-align: center;margin-bottom:2rem"><img src="images/layout/NK8_Photo.png" style="width:700px" /></div>
+		<div style="text-align: center;margin-bottom:2rem"><img src="images/layout/groupphoto.png" style="width:700px" /></div>
 
 	</main>
 	<?php
